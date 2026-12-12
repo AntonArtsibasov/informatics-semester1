@@ -1,3 +1,3 @@
-# Informatics_s1
-Репозиторий для занятий по информатике первого семестра
- 
+# Informatics — Semester 1
+
+Laboratory works for the Informatics course, Semester 1.
