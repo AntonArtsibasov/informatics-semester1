@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\FPC\3.2.0\bin\i386-Win32\fpc.exe" Date="1355043128"/>
+  <Params Value=" -MObjFPC -Scghi -O1 -g -gl -l -vewnhibq -FiC:\Users\alivi_000\YandexDisk\Studies\Semester1\Informatics_s1\module_2_pascal_programming\07_students\lib\i386-win32 -FuC:\Users\alivi_000\YandexDisk\Studies\Semester1\Informatics_s1\module_2_pascal_programming\07_students\ -FUC:\Users\alivi_000\YandexDisk\Studies\Semester1\Informatics_s1\module_2_pascal_programming\07_students\lib\i386-win32\ -FEC:\Users\alivi_000\YandexDisk\Studies\Semester1\Informatics_s1\module_2_pascal_programming\07_students\ -oC:\Users\alivi_000\YandexDisk\Studies\Semester1\Informatics_s1\module_2_pascal_programming\07_students\primer1.exe primer1.pas"/>
+</CONFIG>

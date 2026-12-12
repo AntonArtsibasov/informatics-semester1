@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="11"/>
+    <BuildModes Active="Default"/>
+    <Units Count="6">
+      <Unit0>
+        <Filename Value="laba6.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="13"/>
+        <CursorPos X="89" Y="10"/>
+        <UsageCount Value="32"/>
+        <Loaded Value="True"/>
+      </Unit0>
+      <Unit1>
+        <Filename Value="metody.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="158"/>
+        <CursorPos X="5" Y="198"/>
+        <UsageCount Value="20"/>
+      </Unit1>
+      <Unit2>
+        <Filename Value="metody.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="36" Y="10"/>
+        <UsageCount Value="20"/>
+      </Unit2>
+      <Unit3>
+        <Filename Value="metody.lpi"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="160"/>
+        <CursorPos X="5" Y="198"/>
+        <UsageCount Value="20"/>
+        <DefaultSyntaxHighlighter Value="XML"/>
+      </Unit3>
+      <Unit4>
+        <Filename Value="..\07_students\zadanie3.pas"/>
+        <UnitName Value="zadanie2"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="12" Y="2"/>
+        <UsageCount Value="10"/>
+      </Unit4>
+      <Unit5>
+        <Filename Value="..\07_students\zadanie2.pas"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="5" Y="70"/>
+        <UsageCount Value="10"/>
+      </Unit5>
+    </Units>
+    <JumpHistory Count="6" HistoryIndex="5">
+      <Position1>
+        <Filename Value="laba6.lpr"/>
+        <Caret Line="2" Column="7"/>
+      </Position1>
+      <Position2>
+        <Filename Value="laba6.lpr"/>
+        <Caret Line="4"/>
+      </Position2>
+      <Position3>
+        <Filename Value="laba6.lpr"/>
+        <Caret Line="3" Column="13"/>
+      </Position3>
+      <Position4>
+        <Filename Value="laba6.lpr"/>
+        <Caret Line="2" Column="13"/>
+      </Position4>
+      <Position5>
+        <Filename Value="laba6.lpr"/>
+        <Caret Line="13" Column="48"/>
+      </Position5>
+      <Position6>
+        <Filename Value="laba6.lpr"/>
+        <Caret Line="4" Column="10"/>
+      </Position6>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes Count="0" ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
