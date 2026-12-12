@@ -1,0 +1,10 @@
+# Lazarus build artifacts
+lib/
+backup/
+*.exe
+*.compiled
+*.o
+*.ppu
+*.lpi
+*.lpr
+*.lps
